@@ -3,12 +3,12 @@
   <channel>
     <title>Heads Up</title>
     <item>
-      <title>Heads Up 1.9.9</title>
-      <pubDate>Fri, 20 Nov 2026 18:46:00 +0000</pubDate>
-      <sparkle:shortVersionString>1.9.9</sparkle:shortVersionString>
-      <sparkle:version>98</sparkle:version>
+      <title>Heads Up 1.10.0</title>
+      <pubDate>Wed, 02 Dec 2026 15:39:38 +0000</pubDate>
+      <sparkle:shortVersionString>1.10.0</sparkle:shortVersionString>
+      <sparkle:version>100</sparkle:version>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-      <enclosure url="https://raw.githubusercontent.com/Eloryo-Developments/heads-up-releases/main/updates/HeadsUp-1.9.9.zip" sparkle:edSignature="2Lbc9+NULorNCo/CaGyabUqKSEQt94AhSXxjyTFHd/p4Y/foTj6V8bPYgkxEGGgE1jqa8PVBF449DROo5ygHCg==" length="4862328" type="application/octet-stream"/>
+      <enclosure url="https://raw.githubusercontent.com/Eloryo-Developments/heads-up-releases/main/updates/HeadsUp-1.10.0.zip" sparkle:edSignature="CU8TnEy93oqGoiN0cnAnA6cnVt4nFTnWKj8AzrqtRKXvddNi/p4XTHb5ICloHum+RSMHyf19o0R/50tTZ6nrCQ==" length="4864349" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
